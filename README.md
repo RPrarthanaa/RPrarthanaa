@@ -61,15 +61,6 @@ I'm a Software Engineering graduate who loves building software solutions, from 
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RPrarthanaa&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RPrarthanaa&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
----
-
 ## 📫 Let's Connect
 
 I'm open to software engineering roles and always happy to chat about code, design or collaboration.
